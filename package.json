@@ -1,0 +1,10 @@
+{
+  "name": "apify-mcp-task-evidence",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "run": "node run.mjs",
+    "demo": "node run.mjs --fixture"
+  }
+}

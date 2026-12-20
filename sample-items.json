@@ -1,0 +1,16 @@
+[
+  {
+    "title": "Synthetic example: add pagination to public catalog Actor",
+    "url": "https://example.org/tasks/catalog-pagination",
+    "payer": "Example Foundation",
+    "reward": "US$250",
+    "funding_url": "https://example.org/funding/catalog-pagination",
+    "status": "open",
+    "acceptance_criteria": "Synthetic example only: paginate all public results and include a reproducible fixture."
+  },
+  {
+    "title": "Synthetic example: document connector timeout behavior",
+    "url": "https://example.org/tasks/connector-timeout",
+    "status": "open"
+  }
+]
