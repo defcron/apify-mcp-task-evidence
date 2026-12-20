@@ -22,3 +22,7 @@ Each record can use `title`, `url`, `payer`, `reward`, `funding_url`, `status`, 
 Connect a compatible MCP client to `https://mcp.apify.com/?tools=actors,docs,apify/web-search,apify/web-fetch`. Ask it to find a public, permitted source of task listings; inspect the Actor's input schema and pricing; then call it with a small `maxItems` and a cost cap. Export dataset items and run the local formatter. Check source links manually before relying on any record. Do not scrape gated data or use a task listing as proof of escrow.
 
 Use synthetic or public records. Do not place credentials, private inbox content, or customer data in fixtures. Actor use may incur charges; review the displayed price and cap before running it.
+
+## Optional manual review
+
+One public task or bounty evidence review is C$150. I check the current task state, named payer, stated reward, funding evidence, acceptance criteria, and unresolved payment questions, then deliver a concise written note. This review does not certify escrow or guarantee payment. To request a scope and timing, email jeremy@jeremycarter.ca. Interac e-Transfer is accepted; USDC on Base can be arranged by email.
